@@ -1,0 +1,5 @@
+{
+  "name": "Keep: AI Illustration Variator",
+  "description": "Upload an illustration or avatar, provide text prompts, and generate creative variations using the Gemini AI image model. Multiple styles can be added.",
+  "requestFramePermissions": []
+}
